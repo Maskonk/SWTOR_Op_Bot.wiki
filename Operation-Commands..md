@@ -1,6 +1,7 @@
 All of the commands spefic to Operations. Command names are in bold and parameters enclosed in <>. Optional parameters are enclosed in square brackets [].
 ***
 
+### List all operations for the server  
 **-list_all_operations**  
 Aliases: ops, operations, list
 Description:  
@@ -9,6 +10,7 @@ Displays a list of all operations currently stored for the server and their id.
 Example:   
 > -list
 
+### Show a spefic operations details  
 **-list_operation** <operation_number>  
 Aliases: op, operation, show
 Parameters:
@@ -19,6 +21,7 @@ Displays the details for the spefic operation.
 Example:   
 > -show 1
 
+### Create a new operation  
 **-new_operation** <operation_code> <difficulty_code> <size> <date> <time>  
 Aliases: new, new_op, create, c
 Parameters:
@@ -28,12 +31,13 @@ Parameters:
 * date: The date of the operation. Currently the only format accepted is dd/mm/yy.
 * Time: The time in CEST that the operation will take place. Currently the only format accepted is hh:mm.
 Description:  
-Creates a new operation with the given parameters then attempts to pin the message to the channel. Inputs are validated against the accepted code lists and date and time inputs are checks to make sure the date has not passed. 
+Creates a new operation with the given parameters then attempts to pin the message to the channel. Inputs are validated against the accepted code lists and date and time inputs are checks to make sure the date has not passed. An operation id is automaticly generated for the operation and is used as a key for sign ups.
 
 Example:   
 > -new TFB MM 8 22/10/20 19:30
 
 
+### Sign up to an operation  
 **-sign_up** <operation_number> <main_role> [<alt_role>]  
 Aliases: sign, join
 Parameters:
@@ -41,7 +45,44 @@ Parameters:
 * main_role: Main role to be signed up as. Valid roles are Tank, DPS or Healer. Also accepts short hand such as t, d, h.
 * alt_role: Optional alternative role to be signed up as. Also accepts short hand such as t, d, h.
 Description:  
-Signs up to a given operation with the given roles.
+Signs up to a given operation with the given roles. Running this command a second time with different roles will update the oringinal sign up with the new roles.
 
 Example:   
 > -sign 1 Tank DPS
+
+
+### Remove sign up from operation  
+**-unsign_up** <operation_number> 
+Aliases: unsign, quit
+Parameters:
+* operation_number: The id number of the operation to join.
+Description:  
+Removes the sign up from the given operation.
+
+Example:   
+> -quit 1
+
+### Update an operation  
+**-update_operation** <operation_number> <attribute> <new_value> 
+Aliases: update
+Parameters:
+* operation_number: The id number of the operation to update.
+* attribute: The attribute of the operation to update. Valid attributes are: operation, difficulty, size, date and time.
+* new_value: The new value to be updated. Must be a valid replacement following the same validation as in the operations creation.
+Description:  
+Updates the operations attribute with the new value. Usage is restricted to the creator of the operation or an Admin.
+
+Examples:   
+> -update 1 operation tos  
+> -update 1 date 27/10/20
+
+### Delete an operation  
+**-delete_operation** <operation_number>
+Aliases: delete
+Parameters:
+* operation_number: The id number of the operation to be deleted.
+Description:  
+Deletes the given operation. Does not delete the discord message just the operations from the bot. Usage is restricted to the creator of the operation or an Admin.
+
+Example:   
+> -delete 1
