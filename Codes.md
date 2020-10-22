@@ -26,6 +26,18 @@ Codes for the bot’s commands.
 * sm: Story Mode
 * vm: Veteran Mode
 * mm: Master Mode  
-_While the next two are valid inputs they are no longer used in game and the bit translates them to their newer counterparts noted in brackets._
+_While the next two are valid inputs they are no longer used in game and the bot translates them to their newer counterparts noted in brackets._
 * hm: Hard Mode (Veteran Mode)
 * nim: Nightmare Mode (Master Mode)
+
+### Role abreviations
+#### Tank
+* t
+* Tank
+#### DPS
+* d
+* dps
+#### Healer
+* h
+* heals
+* healer
