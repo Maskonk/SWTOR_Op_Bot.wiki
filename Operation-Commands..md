@@ -42,10 +42,10 @@ Example:
 Aliases: sign, join
 Parameters:
 * operation_number: The id number of the operation to join.
-* main_role: Main role to be signed up as. Valid roles are Tank, DPS or Healer. Also accepts short hand such as t, d, h.
+* main_role: Main role to be signed up as. Valid roles are Tank, DPS or Healer. Also accepts shorthand such as t, d, h.
 * alt_role: Optional alternative role to be signed up as. Also accepts short hand such as t, d, h.
 Description:  
-Signs up to a given operation with the given roles. Running this command a second time with different roles will update the oringinal sign up with the new roles.
+Signs up to a given operation with the given roles. Running this command, a second time with different roles will update the original sign up with the new roles.
 
 Example:   
 > -sign 1 Tank DPS
