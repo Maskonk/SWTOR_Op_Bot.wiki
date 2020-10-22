@@ -1,0 +1,31 @@
+Codes for the bot’s commands.
+
+### Operation codes  
+* ev: Eternity Vault
+* kp: Karagga's Palace
+* ec: Explosive Conflict
+* tfb: Terror From Beyond
+* s&v: Scum and Villainy
+* df: Dread Fortress
+* dp: Dread Palace
+* rav: Ravagers
+* tos: Temple of Sacrifice
+* gftm: Gods from the Machine
+* dxun: Nature of Progress
+* tc: Toborro's Courtyard
+* cm: Colossal Monolith
+* gq: Geonosian Queen
+* eye: Eyeless
+* xeno: Xenoanalyst
+* wb: World Boss
+* gf: Group finder
+* other: Other activity
+
+
+### Difficulty codes
+* sm: Story Mode
+* vm: Veteran Mode
+* mm: Master Mode  
+_While the next two are valid inputs they are no longer used in game and the bit translates them to their newer counterparts noted in brackets._
+* hm: Hard Mode (Veteran Mode)
+* nim: Nightmare Mode (Master Mode)
