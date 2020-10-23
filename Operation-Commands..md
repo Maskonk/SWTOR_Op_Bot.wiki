@@ -28,8 +28,8 @@ Parameters:
 * operation_code: The 2-3 letter code for the operations. See next page for all codes.
 * difficulty_code: The two letter difficulty codes for the operation. See next page for all codes.
 * size: The size of the operation. The valid sizes are 4, 8, 16, 24.
-* date: The date of the operation. Currently the only format accepted is dd/mm/yy.
-* Time: The time in CEST that the operation will take place. Currently the only format accepted is hh:mm.
+* date: The date of the operation.  
+* Time: The time in CEST that the operation will take place.  
 Description:  
 Creates a new operation with the given parameters then attempts to pin the message to the channel. Inputs are validated against the accepted code lists and date and time inputs are checks to make sure the date has not passed. An operation id is automaticly generated for the operation and is used as a key for sign ups.
 
