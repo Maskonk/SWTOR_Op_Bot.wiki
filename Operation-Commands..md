@@ -22,11 +22,12 @@ Example:
 > -show 1
 
 ### Create a new operation  
-**-new_operation** <operation_code> <difficulty_code> <size> <date> <time>  
+**-new_operation** <operation_code> <difficulty_code> <side> <size> <date> <time>  
 Aliases: new, new_op, create, c
 Parameters:
 * operation_code: The 2-3 letter code for the operations. See next page for all codes.
-* difficulty_code: The two letter difficulty codes for the operation. See next page for all codes.
+* difficulty_code: The two letter difficulty codes for the operation. See next page for all codes.  
+* side: The side the operation is to take place. Rep or Imp. Also accepts variants such as r, i, Republic, Imperial.
 * size: The size of the operation. The valid sizes are 4, 8, 16, 24.
 * date: The date of the operation.  
 * Time: The time in CEST that the operation will take place.  
