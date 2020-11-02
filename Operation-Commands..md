@@ -89,7 +89,7 @@ Example:
 > -delete 1
 
 ### Sign someone else up. (Restricted)  
-**-add_sign_up** <operation_number> <name> <main_role> [alt_role] 
+**-add_sign_up** <operation_number> <name> <main_role> [alt_role]  
 Aliases: add
 Parameters:
 * operation_number: The id number of the operation for the sign up to be added to. 
@@ -101,3 +101,15 @@ Adds a name to the sign ups. Usage is restricted to the creator of the operation
 
 Example:   
 > -add 1 Maskonk Tank DPS
+
+### Remove someone elses sign up. (Restricted)  
+**-remove_sign_up** <operation_number> <name> 
+Aliases: remove
+Parameters:
+* operation_number: The id number of the operation for the sign up to be added to. 
+* name: Name of the person to be removed, should match their discord server name.
+Description:  
+Removes a name to the sign ups. Usage is restricted to the creator of the operation or an Admin.  
+
+Example:   
+> -remove 1 Maskonk 
