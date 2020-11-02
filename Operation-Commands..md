@@ -1,4 +1,4 @@
-All of the commands spefic to Operations. Command names are in bold and parameters enclosed in <>. Optional parameters are enclosed in square brackets [].
+All of the commands spefic to Operations. Command names are in bold and parameters enclosed in <>. Optional parameters are enclosed in square brackets []. Some commands are restricted to admins and the operations creator. 
 ***
 
 ### List all operations for the server  
@@ -39,7 +39,7 @@ Example:
 
 
 ### Sign up to an operation  
-**-sign_up** <operation_number> <main_role> [<alt_role>]  
+**-sign_up** <operation_number> <main_role> [alt_role]  
 Aliases: sign, join
 Parameters:
 * operation_number: The id number of the operation to join.
@@ -52,7 +52,7 @@ Example:
 > -sign 1 Tank DPS
 
 
-### Remove sign up from operation  
+### Remove own sign up from operation  
 **-unsign_up** <operation_number> 
 Aliases: unsign, quit
 Parameters:
@@ -63,7 +63,7 @@ Removes the sign up from the given operation.
 Example:   
 > -quit 1
 
-### Update an operation  
+### Update an operation (Restricted)  
 **-update_operation** <operation_number> <attribute> <new_value> 
 Aliases: update
 Parameters:
@@ -77,13 +77,27 @@ Examples:
 > -update 1 operation tos  
 > -update 1 date 27/10/20
 
-### Delete an operation  
+### Delete an operation (Restricted)  
 **-delete_operation** <operation_number>
 Aliases: delete
 Parameters:
 * operation_number: The id number of the operation to be deleted.
 Description:  
-Deletes the given operation. Does not delete the discord message just the operations from the bot. Usage is restricted to the creator of the operation or an Admin.
+Deletes the given operation. Does not delete the discord message just the operations from the bot. Usage is restricted to the creator of the operation or an Admin. 
 
 Example:   
 > -delete 1
+
+### Sign someone else up. (Restricted)  
+**-add_sign_up** <operation_number> <name> <main_role> [alt_role] 
+Aliases: add
+Parameters:
+* operation_number: The id number of the operation for the sign up to be added to. 
+* name: Name of the person to be added, should match their discord server name.
+* main_role: The main role of the person being signed up.
+* alt_role: Optional alternative role of the person being signed up.
+Description:  
+Adds a name to the sign ups. Usage is restricted to the creator of the operation or an Admin.  
+
+Example:   
+> -add 1 Maskonk Tank DPS
