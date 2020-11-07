@@ -43,7 +43,17 @@ _While the next two are valid inputs they are no longer used in game and the bot
 * heals
 * healer
 
-### Specialization tags
+### Size variants
+* 1
+* 4
+* 8
+* 16
+* 24
+* 1t5d
+* 1h5d
+* 6d
+
+### Specialization tags (For Spec command)
 * dps
 * heal
 * tank
